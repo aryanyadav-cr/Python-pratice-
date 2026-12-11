@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # name = input("Enter your name: ")
 # print(f"My name is, {name}!")
 # print("This is my first code")
@@ -44,3 +45,8 @@ print(a>b)
 print(a<b)
 print(a>=b)
 print(a<=b)
+=======
+rabbit = Rabbit()
+hawk = Hawk(Pray)
+fish = Fish()
+>>>>>>> edc9013 (Basicproject)

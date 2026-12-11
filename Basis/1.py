@@ -1,4 +1,9 @@
+<<<<<<< HEAD
 # In Python, use # for single-line comments and triple quotes (''' ''') for multi-line comments.
+=======
+#Chapter 1
+
+>>>>>>> edc9013 (Basicproject)
 # name = input("Enter your name: ")
 # print(f"My name is, {name}!")
 # print("This is my first code")
