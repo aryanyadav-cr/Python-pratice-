@@ -105,9 +105,25 @@ def f(s,i):
         return False
    return f(s,i+1)
 
+s="hello"
+if f(s,0):
+    print("palindrome")
+else:
+    print("not palindrom")
+   
+def f(s,i):
+   n=len(s)
+
+   if i>=n//2:
+       return True
+   
+   if s[i]!=s[n-i-1]:
+        return False
+   return f(s,i+1)
+
 s="121"
 if f(s,0):
     print("palindrome")
 else:
-    print("not palindrome")
+    print("not palindrom")
    
