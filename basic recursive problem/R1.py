@@ -50,7 +50,6 @@ def f(i,n):
 n=4
 f(1,n)
 
-'''
 #parameterized recursion
 def f(i,total):
     if i<1:
@@ -67,3 +66,48 @@ def f(n):
     return n+f(n-1)
 n=3
 print(f(n))
+
+
+
+#reverse a array using recursion with two variable
+
+def reverse(arr,l,r):
+    if l>=r:
+       return
+    arr[l],arr[r]=arr[r],arr[l]
+    reverse(arr,l+1,r-1)
+arr=[1,2,3,4,5]
+reverse(arr,0,len(arr)-1)
+print(arr)
+
+
+#reverse a array using recursion with one variable
+def f(arr,i):
+    n=len(arr)
+    if i>=n//2:
+        return
+    arr[i],arr[n-i-1]=arr[n-i-1],arr[i]
+    f(arr,i+1)
+
+arr=[1,3,5,7,9]
+f(arr,0)
+print(arr)
+'''
+#Check the string are palindrome 
+
+def f(s,i):
+   n=len(s)
+
+   if i>=n//2:
+       return True
+   
+   if s[i]!=s[n-i-1]:
+        return False
+   return f(s,i+1)
+
+s="121"
+if f(s,0):
+    print("palindrome")
+else:
+    print("not palindrome")
+   
